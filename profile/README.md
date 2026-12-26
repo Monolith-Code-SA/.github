@@ -1,5 +1,5 @@
 ![Monolith Code](https://raw.githubusercontent.com/Monolith-Code-SA/.github/main/profile/banner.jpg)
 
-Bespoke software for Saudi businesses. Made in Jeddah.
+Software built around your business. Made in Saudi.
 
-[monolithcoding.com](https://monolithcoding.com)
+[monolithcode.sa](https://monolithcode.sa)
